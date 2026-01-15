@@ -1,0 +1,7 @@
+:root{
+    --fondoPrincipal: radial-gradient(circle at 120% 60%, #0c1931, #071023, #030816, #01030a, #000102, #000000, #000000, #000102, #01030a, #030816, #071023, #0c1931);
+    --diferente: radial-gradient(circle at -20% 60%, #020710, #071023, #071023, #0c1931, #0c1931); 
+    --letrametal:linear-gradient(#f00, #fff);
+    --letrametal2:linear-gradient(#fff, #f00);
+    --colorprincipal:#0c0c47
+}
